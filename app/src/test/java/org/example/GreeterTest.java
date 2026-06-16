@@ -6,7 +6,7 @@ import static org.junit.jupiter.api.Assertions.*;
 class GreeterTest {
   @Test
   void itHasAGreeting() {
-    Greeter greeter = new Greeter();
-    assertEquals(greeter.getGreeting(), "Hello World!");
+    HelloWorld helloworld = new HelloWorld();
+    assertEquals ("Hello World!", helloworld.getGreeting());
   }
 }

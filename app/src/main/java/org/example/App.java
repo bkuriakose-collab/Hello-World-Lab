@@ -2,7 +2,7 @@ package org.example;
 
 public class App {
     public static void main(String[] args) {
-      Greeter greeter = new Greeter();
-      System.out.println(greeter.getGreeting());
+      HelloWorld helloworld = new HelloWorld();
+      System.out.println(helloworld.getGreeting());
     }
 }
